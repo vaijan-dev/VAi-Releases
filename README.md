@@ -86,11 +86,9 @@ VAi is an independently developed Android project.
 
 Review requested Android permissions before granting them. Enable permissions only when required by the features you use.
 
-## 🔗 Project Links
+## 🔗 Project Link
 
-- **Download:** [Latest Release](https://github.com/vaijan-dev/VAi-Releases/releases/latest)
 - **All Versions:** [GitHub Releases](https://github.com/vaijan-dev/VAi-Releases/releases)
-- **Development:** [VAi-Android](https://github.com/vaijan-dev/VAi-Android)
 
 ---
 
