@@ -11,7 +11,7 @@ An expressive floating Android companion designed to bring personality and inter
 
 [⬇ Download Latest Version](https://github.com/vaijan-dev/VAi-Releases/releases/latest)
 
-[Development Repository](https://github.com/vaijan-dev/VAi-Android)
+
 
 </div>
 
